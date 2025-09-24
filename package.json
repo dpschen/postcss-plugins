@@ -31,10 +31,10 @@
 		"@rollup/plugin-node-resolve": "^15.0.0",
 		"@rollup/plugin-terser": "^0.4.0",
 		"@rollup/plugin-typescript": "^11.0.0",
-		"@stryker-mutator/core": "^6.0.2",
+		"@stryker-mutator/core": "^9.1.1",
 		"@typescript-eslint/eslint-plugin": "^5.48.1",
 		"eslint": "^8.32.0",
-		"rollup": "^3.17.1",
+		"rollup": "^3.29.5",
 		"tslib": "^2.4.1",
 		"typescript": "^5.0.0"
 	},
